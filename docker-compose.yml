@@ -1,0 +1,10 @@
+version: '3'
+
+
+services:
+  jamtaba:
+    build: .
+    ports:
+      - "2049:2049"
+    extra_hosts:
+      - "www-dev.cockos.com:50.17.197.42"
